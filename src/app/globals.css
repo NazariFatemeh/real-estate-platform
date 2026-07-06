@@ -4,7 +4,12 @@
   --background: #ffffff;
   --foreground: #171717;
 }
-
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  /* font-weight: 200; */
+}
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -19,8 +24,20 @@
   }
 }
 
+a {
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  max-width: 1200px;
+  overflow-x: hidden;
+  margin: auto;
+  padding: 0 10px;
 }
